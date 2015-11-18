@@ -1,1 +1,1 @@
-Welcome to the tiny-stone wiki!
+Welcome to the tiny-stone wiki!Hello！
